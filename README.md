@@ -35,8 +35,8 @@ and check the result in real use.
       <br><br>
       <b>TypeScript, React, MediaPipe, Web Workers, Vitest</b>
       <br><br>
-      <a href="https://jonathanshefer.github.io/aerocam-site/">Live site</a> |
-      <a href="https://jonathanshefer.github.io/aerocam-site/app/?start=demo">Demo</a> |
+      <a href="https://jonathanshefer.github.io/aerocam/">Live site</a> |
+      <a href="https://jonathanshefer.github.io/aerocam/app/?start=demo">Demo</a> |
       <a href="https://github.com/JonathanShefer/aerocam">Code</a>
     </td>
     <td width="50%" valign="top">
